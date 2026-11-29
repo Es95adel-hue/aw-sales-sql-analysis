@@ -7,7 +7,6 @@ An end-to-end SQL Server project on the AdventureWorks sales dataset (2020 to mi
 ## Data
 
 Source: AdventureWorks sales CSV files from Kaggle (10 files: calendar, customers, product categories, products, subcategories, returns, sales 2020, 2021, 2022, territory).
-Dataset link: `<add the Kaggle dataset link you used here>`
 
 The raw CSV files are not stored in this repo. Download them and import them yourself (see `docs/import_notes.md`).
 
